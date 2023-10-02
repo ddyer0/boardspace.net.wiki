@@ -52,4 +52,8 @@ All completed online games are saved and can be reviewed online or offline.  The
 * There is an ELO type ranking system for online games, with ad-hoc tweaks to prevent excessive gaming the system.
 * There is also a "king of the hill" ladder ranking system.
 
+## Custom Launcher
+The preferred method for launching boardspace on a desktop provides similar functionality to Java Web Start, but without the picky formatting, and without requiring signed jar files. This guarantees the code the users are using is always up to date.
+
+
 
