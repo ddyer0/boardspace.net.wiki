@@ -2,7 +2,7 @@
 
 ## Supported Platforms
 * Desktop mode, running java code directly, works on Windows, MacOs and Linux - wherever java runs.
-* Android and IOS mobile platforms are supported by a Codename1 port.  The sources are 95% the same, and individual games are almost 100% the same.
+* Android and IOS mobile platforms are supported by a Codename1 port.  The sources are 95% the same, and individual games are almost 100% the same.  Here is the [Slide Deck](https://github.com/ddyer0/boardspace.net/blob/main/docs/codename1%20port/jug%20presentation.pdf) from a presentation about the process.
 * use directly in a Browser is not supported.
 
 ## Play modes (real time only)
