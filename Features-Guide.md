@@ -55,5 +55,6 @@ All completed online games are saved and can be reviewed online or offline.  The
 ## Custom Launcher
 The preferred method for launching boardspace on a desktop provides similar functionality to Java Web Start, but without the picky formatting, and without requiring signed jar files. This guarantees the code the users are using is always up to date.
 
-
+## Language Localization
+There is a web based system for maintaining translations of all the text used in the games.
 
