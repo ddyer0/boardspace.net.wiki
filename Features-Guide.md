@@ -10,7 +10,7 @@
 * Offline review of completed games is available for all games.
 * Offline pass-and-play is supported for all games, although it doesn't make for sensible game play in a few cases.
 * Offline table play (on Playtable, GameBoard, or Infinity game table, or similar devices) is supported, with optional use as a companion app.
-
+![Table play with companion app](https://github.com/ddyer0/boardspace.net/blob/main/server/boardspace.net/html/images/companion-app.jpg)
 ## Play modes (turn based)
 * Generally not supported, but real time games can be abandoned and restarted.
 
