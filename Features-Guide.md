@@ -32,10 +32,10 @@ completely new set of games.
 
 ## Lobby
 The online branch of the project uses a "lobby" model to set up games from the game list and allow potential players to communicate .
-
+![Online Game Lobby](https://github.com/ddyer0/boardspace.net/blob/main/server/boardspace.net/html/images/lobby-guide.jpg)
 ## Offline Launcher
 The offline launcher uses the same game list as the online game list, but presents appropriately for pass and play or for games around a table.
-
+![Offline Launcher](https://github.com/ddyer0/boardspace.net/blob/main/server/boardspace.net/html/images/launcher.jpg)
 ## Companion applications.
 The main client acts as it's own companion for table games which require it, so another copy of the same client, running on a separate device, can be used to display private information.
 
