@@ -6,7 +6,7 @@
 * use directly in a Browser is not supported.
 
 ## Play modes (real time only)
-* Online play from your desktop or mobile is the primary mode.
+* Online play from your desktop or mobile is the primary mode.  It's possible to spectate in online games, and also to rejoin or restart games that were interrupted for any reason.  Completed games are permanently archived for later review.
 * Offline review of completed games is available for all games.
 * Offline pass-and-play is supported for all games, although it doesn't make for sensible game play in a few cases.
 * Offline table play (on Playtable, GameBoard, or Infinity game table, or similar devices) is supported, with optional use as a companion app.
