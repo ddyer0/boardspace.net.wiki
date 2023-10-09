@@ -19,8 +19,8 @@ A custom server, written in C, listens on a TCP socket and acts as a multiplexer
 
 ## Networking
 * Online play at Boardspace has a custom server (written in C) for the actual games, and uses TCP sockets for communication.
-* HTTP based services which handle ancillary tasks such as registration, login, scoring, tournaments, and leader boards.
-* For companion app functionality in table based games, the the client itself acts as a TCP server, and copies of the client connect over the LAN using TCP.  This mode uses a UDP beacon to help the host and clients find one another.
+* HTTP based services handle ancillary tasks such as registration, login, scoring, tournaments, and leader boards.
+* For companion app functionality in table based games, the the client itself acts as a TCP server, and copies of the client connect over the LAN using TCP.  This mode uses a UDP beacon to help the host and clients find one another.  No central web server is needed.
 
 ## Game Client
 The game client is written in Java.  There is a large body of "standard game support" code to handle things such as graphics, board layout, networking, input gestures, robot players, time keeping, generic board representation and so on, such that the code for individual games can be quite small.  The same game code can be used for both online and offline games (generally, the game doesn't even know if it is online or offline).
