@@ -2,7 +2,7 @@
 
 ## Supported Platforms
 * Desktop mode, running java code directly, works on Windows, MacOs and Linux - wherever java runs.
-* Android and IOS mobile platforms are supported by a [Codenameone](https://www.codenameone.com/)port.  The sources are 95% the same, and individual games are almost 100% the same.  Here is the [Slide Deck](https://github.com/ddyer0/boardspace.net/blob/main/docs/codename1%20port/jug%20presentation.pdf) from a presentation about the process.
+* Android and IOS mobile platforms are supported by a [Codenameone](https://www.codenameone.com/) port.  The sources are 95% the same, and individual games are almost 100% the same.  Here is the [Slide Deck](https://github.com/ddyer0/boardspace.net/blob/main/docs/codename1%20port/jug%20presentation.pdf) from a presentation about the process.
 * use directly in a Browser is supported for desktop browsers.  This is still experimental and lacks sound, but it's a miracle thanks to [Cheerpj](https://cheerpj.com/)
 
 ## Play modes (real time only)
