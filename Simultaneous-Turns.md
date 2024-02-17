@@ -11,8 +11,22 @@ A few games have states where multiple players are allowed to move simultaneousl
 to guarantee that all players and the game server agree on the state.  The least satisfactory way is to 
 change simultaneous play into synchronous play.   Examples from Boardspace games include
 * the preliminary setup phases such as the "choose recruits" phase in Euphoria, the goal-setting phase in Blooms
-* the simultaneous auction phase in Container and in Q.E.
+* the alternating synchronous play and simultaneous auctions as in Container and in Q.E.
 * the continuous free-for-all of movement in HoneyComb and Sprint
 * for all games, simultaneous control is expected when reviewing a completed game.
+
+Here are some different strategies, used in one or more games at Boardspace.
+
+* Virtual Token.  
+Under the hood, play is still synchronous, but changes are deferred until the turn 'comes around to a particular client.
+* Ephemeral + Canonicalize.
+Simultaneous moves are allowed, but are identified as "ephemeral".  At some point each client exits simultaneous mode, and
+when all players have switched back to synchronous, the ephemeral changes are canonicalized to a particular order and made
+permanent.  This can get pretty complex.
+* Designated Recorder
+One client is designated as the recorder, and by definition that client's state is the canonical state.  
+* Explicit token
+Control (and permission to make changes) is explicitly transferred among the clients.
+
 
 
