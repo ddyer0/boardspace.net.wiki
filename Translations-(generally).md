@@ -15,3 +15,5 @@ UploadStrings collects all the translatable strings (and their English translati
 DownloadLanguages extracts the translations for all languages, and positions them to be built into Language.jar and incorporated
 into Language.res (for the codename1 branch)
 
+There's a web based interface to maintain the translations,  /cgi-bin/translation.cgi  
+
