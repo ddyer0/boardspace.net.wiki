@@ -4,6 +4,8 @@
 4. In eclipse, browse to the same /client/eclipse/ directory and click ok
 
 This should present you with a menu of 10 or so projects. Make sure all are selected. and click Ok.
+Some of the projects will contain physical paths that need to be changed to match where you placed
+your repository.  Editing the build paths of the affected projects should resolve all the errors.
 
 This should result in a lot of compilation activity, and end with a few warnings and no errors.
 
