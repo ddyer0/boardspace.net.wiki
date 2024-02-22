@@ -26,8 +26,21 @@ The projects are these:
 * joi associated with bsh
 * pf another cute (and optional) debugging aid.
 
+Note that the desktop development environment is not used directly to build the deployed .jar files. In principle there
+could be an "ant" or "maven" build process, but there is not.  Instead see 
+
 One other important note.  The mobile branch uses a toolkit and service called https://codenameone.com/ which requires
 a paid subscription to build the apps.  The sources for the mobile are *almost* a copy of the sources for the desktop
 java version.  Most files differ only in some #include files in the headers.  In general, unless debugging features that
 are specific to mobiles, do all development and debugging using the desktop sources, then copy the results to the mobile
 branch.  
+
+## Maven Builds
+An additional complication of the mobile/codename1 branch of development is that the main builds (described above) are using
+semi-legacy methods.  The modern and preferred method to develop mobiles uses Maven instead of Ant to build things. The client/maven/
+folder has a set of working codename1 builds using this newer tech.  It shares all the java sources with the "ant" codename1
+builds.   If you need to use the maven builds, one *very important* requirement is that you must use a legacy JDK to build 
+with them.  Currently recommended is jdk-1.18.   In Eclipse, preferences, java add and select as default a jdk1-1.8 environment.
+
+
+
