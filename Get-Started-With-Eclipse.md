@@ -27,7 +27,7 @@ The projects are these:
 * pf another cute (and optional) debugging aid.
 
 Note that the desktop development environment is not used directly to build the deployed .jar files. In principle there
-could be an "ant" or "maven" build process, but there is not.  Instead see 
+could be an "ant" or "maven" build process, but there is not.  Instead see [Deploying to Desktop](https://github.com/ddyer0/boardspace.net/wiki/Deploying-to-Desktop)
 
 One other important note.  The mobile branch uses a toolkit and service called https://codenameone.com/ which requires
 a paid subscription to build the apps.  The sources for the mobile are *almost* a copy of the sources for the desktop
