@@ -12,7 +12,7 @@
 * Offline table play (on Playtable, GameBoard, or Infinity game table, or similar devices) is supported, with optional use as a companion app.
 ![Table play with companion app](https://github.com/ddyer0/boardspace.net/blob/main/server/boardspace.net/html/images/companion-app.jpg)
 ## Play modes (turn based)
-* Generally not supported, but real time games can be abandoned and restarted.
+* Supported.  Turn based games are launched using a third "main interface" (The other two are the online lobby and the offline game launcher).  Games are archived alongside real time games, but the is a parallel universe of rankings for turn based games.
 
 ## Game Server
 A custom server, written in C, listens on a TCP socket and acts as a multiplexer among the game clients.  The communication protocols above the raw tcp socket levels are ad-hoc and do not conform to any particular standard.   The game server also serves as a nexus for logging errors and other activity, saving completed game records, and maintaining a restartable game state for all the active games.
